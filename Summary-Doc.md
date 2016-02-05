@@ -2,7 +2,7 @@
 
 ## warmup.py
 
-![](warmup.png)
+![](https://github.com/mjw6/iXperienceCodingChallenges/blob/master/warmup.png)
 
 ## battery.py
 
@@ -12,7 +12,7 @@ predict using linear model (regression)
 If the battery was charged >= threshold:
 predict using fixed max_charge value
 
-![](battery.png)
+![](https://github.com/mjw6/iXperienceCodingChallenges/blob/master/battery.png)
 
 ## classifier.py
 
